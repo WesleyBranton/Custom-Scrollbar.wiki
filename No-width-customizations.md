@@ -7,3 +7,5 @@ If your selected scrollbar width is not being applied to any pages in Firefox (l
 5. Restart Firefox.
 
 When Firefox restarts, the extension should now be able to adjust the width of your scrollbars on most pages.
+
+**NOTE:** Some pages cannot be customized by this browser extension. For more information, please review [Pages this extension cannot modify](https://github.com/WesleyBranton/Custom-Scrollbar/wiki/Pages-this-extension-cannot-modify).

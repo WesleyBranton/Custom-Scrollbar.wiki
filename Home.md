@@ -1,1 +1,7 @@
 Welcome to the Custom Scrollbar wiki!
+
+## Having issues with the browser extension?
+* [Custom colors are not applied](https://github.com/WesleyBranton/Custom-Scrollbar/wiki/No-color-customizations)
+* [Custom width is not applied](https://github.com/WesleyBranton/Custom-Scrollbar/wiki/No-width-customizations)
+* [Customized scrollbar not working in Private Browsing](https://github.com/WesleyBranton/Custom-Scrollbar/wiki/No-customizations-in-Private-Browsing-mode)
+* [What pages does this extension not customize?](https://github.com/WesleyBranton/Custom-Scrollbar/wiki/Pages-this-extension-cannot-modify)

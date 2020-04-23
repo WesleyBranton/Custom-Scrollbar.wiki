@@ -1,4 +1,4 @@
-If your custom scrollbar is not being displayed on any pages in Firefox (like this page for example) when in [Private Browsing](https://support.mozilla.org/kb/private-browsing-use-firefox-without-history), the extension likely doesn't have permission to run while in Private Browsing mode. This is the default behaviour of Firefox, to protect user privacy.
+If your custom scrollbar is not being displayed on any pages in Firefox when in [Private Browsing](https://support.mozilla.org/kb/private-browsing-use-firefox-without-history), the extension likely doesn't have permission to run while in Private Browsing mode. This is the default behaviour of Firefox, to protect user privacy.
 
 To enable this feature, follow these steps:
 

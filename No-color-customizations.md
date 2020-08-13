@@ -1,3 +1,5 @@
+> **NOTE:** The preferences referenced in this document do not exist on Firefox 79 or higher.
+
 If your custom scrollbar color is not being applied to any pages in Firefox, scrollbar color customization may be disabled in your browser. To enable this feature, follow these steps:
 
 1. Type `about:config` in the Firefox address bar to open the [Firefox Configuration Editor](https://support.mozilla.org/kb/about-config-editor-firefox).

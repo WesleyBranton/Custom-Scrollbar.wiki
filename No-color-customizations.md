@@ -8,4 +8,4 @@ If your custom scrollbar color is not being applied to any pages in Firefox, scr
 
 When Firefox restarts, the extension should now be able to adjust the color of your scrollbars on most pages.
 
-**NOTE:** Some pages cannot be customized by this browser extension. For more information, please review [Pages this extension cannot modify](https://github.com/WesleyBranton/Custom-Scrollbar/wiki/Pages-this-extension-cannot-modify).
+> **NOTE:** Some pages cannot be customized by this browser extension. For more information, please review [Pages this extension cannot modify](https://github.com/WesleyBranton/Custom-Scrollbar/wiki/Pages-this-extension-cannot-modify).

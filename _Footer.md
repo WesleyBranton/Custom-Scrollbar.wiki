@@ -1,1 +1,1 @@
-[Support this project](https://www.paypal.me/wbrantonaddons)
+[Support this project](https://paypal.me/wbrantonaddons)

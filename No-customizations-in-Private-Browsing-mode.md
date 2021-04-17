@@ -4,21 +4,21 @@ If your custom scrollbar is not being displayed on any pages when in Private Bro
 
 To allow the add-on to run while in Private Browsing mode, follow these steps:
 
-<!--## Firefox-->
+## Firefox
 1. Press the menu button (three horizontal lines) in the top-right of the browser.
 2. Select the `Add-ons` option.
 2. Select the `Custom Scrollbars` extension from the list of enabled add-ons.
 3. Under the `Details` tab, ensure that `Run in Private Windows` option is set to `Allow`.
 4. Restart Firefox.
 
-<!--## Google Chrome
+## Google Chrome
 1. Press the menu button (three stacked dots) in the top-right of the browser.
 2. Hover over `More Tools` and select `Extensions`.
 3. Press the `Details` button in the `Custom Scrollbars` box.
 4. Ensure that the toggle for the `Allow in incognito` option is set to on (it will be blue with the switch set to the right).
 5. Restart Google Chrome.
 
-## Microsoft Edge
+<!--## Microsoft Edge
 1. Press the menu button (three dots) in the top-right of the browser.
 2. Select `Extensions`.
 3. Press the `Details` link in the `Custom Scrollbars` box on the list of installed extensions.

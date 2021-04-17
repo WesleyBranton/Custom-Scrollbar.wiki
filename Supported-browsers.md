@@ -4,3 +4,4 @@ Included in the list are the links to the official websites where the add-on can
 
 ## Supported browsers
 * Mozilla Firefox ([Download from AMO](https://addons.mozilla.org/firefox/addon/custom-scrollbars/))
+* Google Chrome ([Download from Chrome Web Store](https://chrome.google.com/webstore/detail/custom-scrollbars/ddbipglapfjojhfapmpmofnaoellkggc))

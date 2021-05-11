@@ -18,14 +18,14 @@ To allow the add-on to run while in Private Browsing mode, follow these steps:
 4. Ensure that the toggle for the `Allow in incognito` option is set to on (it will be blue with the switch set to the right).
 5. Restart Google Chrome.
 
-<!--## Microsoft Edge
+## Microsoft Edge
 1. Press the menu button (three dots) in the top-right of the browser.
 2. Select `Extensions`.
 3. Press the `Details` link in the `Custom Scrollbars` box on the list of installed extensions.
 4. Ensure the `Allow in InPrivate` option is checked.
 5. Restart Microsoft Edge.
 
-## Opera
+<!--## Opera
 1. Press the Opera menu button (the Opera logo) in the top-left of the browser.
 2. Hover over `Extensions` and select `Extensions`.
 3. Press the `Details` button on the `Custom Scrollbars` box.

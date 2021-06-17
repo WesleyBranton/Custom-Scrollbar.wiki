@@ -1,7 +1,8 @@
 The Custom Scrollbars add-on has been improved by a number of individuals who have donated their time and effort into making this add-on the best it can be. This add-on would not be possible without the dedication of the following generous people:
 
 Federica Serpente<br>
-Heimen Stoffels
+Heimen Stoffels<br>
+TrisKB
 
 ***
 

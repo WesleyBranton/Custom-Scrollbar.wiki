@@ -1,1 +1,1 @@
-[Support this project](https://paypal.me/wbrantonaddons) - [[Privacy Policy]]
+[Support this project](https://paypal.me/wbrantonaddons) - [[Privacy Policy]] - [[Credits]]

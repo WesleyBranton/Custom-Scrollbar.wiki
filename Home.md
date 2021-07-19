@@ -2,6 +2,7 @@ Welcome to the Custom Scrollbar wiki!
 
 ## Features
 * [[Using settings profiles]]
+* [[Using website rules]]
 
 ## Having issues with the browser extension?
 * [Customized scrollbar not working in Private Browsing](https://github.com/WesleyBranton/Custom-Scrollbar/wiki/No-customizations-in-Private-Browsing-mode)

@@ -14,7 +14,9 @@ This is usually only done when you first load a website, but the background scri
 
 In previous versions of the add-on, the content script would tell the background script what website it needs the information for. The message the content script sent to the background script would look something like this:
 
-> Message: "I need the scrollbar settings for example.com, please."
+```
+Message: "I need the scrollbar settings for example.com, please."
+```
 
 This worked well, but it created some issues for websites that have other websites embedded inside of them. For example, if a website has a social media feed embedded within it. To prevent information from being exposed to other websites, a website that is embedded within another website has no idea that it's within another website. This was creating some issues that users didn't like.
 
@@ -26,9 +28,11 @@ To solve this issue, a new approach was taken in version 3.1.
 
 The content script no longer needs to tell the background script what website it is on. Instead, it just tells the background script that it needs the appropriate scrollbar settings. Whenever the content scripts sends a message to the background script, Firefox includes some information in the message so that the background script is able to reply back to the content script. Among this information is the website address that the content script sent the message from and information about the tab the content script is in. Now, the message from the content script looks something like this:
 
-> Message: "I need the scrollbar settings, please."
-> From content script on: example.com
-> Within tab displaying: mozilla.org
+```
+Message: "I need the scrollbar settings, please."
+From content script on: example.com
+Within tab displaying: mozilla.org
+```
 
 Instead of depending on the content script to tell the background script what website settings to load, the background script now uses the information that Firefox includes in the message to determine this. Based on the user's settings (found under the "Advanced Settings" section of the "Website Rules" tab in the add-on options), the background script now load the scrollbar settings for the website on the tab, rather than the website that the content script is running on. In our previous example, the end result would be both Website A and Website B displaying red scrollbars.
 

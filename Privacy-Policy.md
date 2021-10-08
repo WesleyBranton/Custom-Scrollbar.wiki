@@ -1,7 +1,9 @@
 This privacy policy discloses the privacy practices for the *Custom Scrollbars* add-on. This privacy policy applies solely to this browser extension.
 
 ## Information Collection, Use, and Sharing
-This browser extension does not collect or transmit any personal data.
+This browser extension does not collect, transmit or share any personal data.
+
+Users may send feedback while using the add-on and upon uninstalling the add-on. This optional process is completed through the *Custom Scrollbars* website. Data collected through the feedback process is used to improve the functionality of the add-on and is not shared with any third-party. User feedback may include information about the user's system, including the operating system and internet browser. Users can opt out of sending system information.
 
 ## Permissions
 In order to function properly, this browser extension requires permission to access certain features and data on your internet browser. For more information about why these permissions are required, see the [[About Permissions]] page.

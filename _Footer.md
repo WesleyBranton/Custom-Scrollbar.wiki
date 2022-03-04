@@ -1,1 +1,1 @@
-[Support this project](https://paypal.me/wbrantonaddons) - [[Privacy Policy]] - [[Credits]]
+[Support this project](https://paypal.me/wbrantonaddons) - [Privacy Policy](https://addons.wesleybranton.com/addon/custom-scrollbars/privacy/) - [[Credits]]

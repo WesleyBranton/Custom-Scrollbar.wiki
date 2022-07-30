@@ -38,7 +38,7 @@ From content script on: example.com
 Within tab displaying: mozilla.org
 ```
 
-Instead of depending on the content script to tell the background script what website settings to load, the background script now uses the information that Firefox includes in the message to determine this. Based on the user's settings (found under the "Advanced Settings" section of the "Website Rules" tab in the add-on options), the background script now load the scrollbar settings for the website on the tab, rather than the website that the content script is running on. In our previous example, the end result would be both Website A and Website B displaying red scrollbars.
+Instead of depending on the content script to tell the background script what website settings to load, the background script now uses the information that Firefox includes in the message to determine this. Based on the user's settings (found under the `Advanced Settings` section of the `Website Rules` tab in the add-on options), the background script now load the scrollbar settings for the website on the tab, rather than the website that the content script is running on. In our previous example, the end result would be both Website A and Website B displaying red scrollbars.
 
 Because the message from the content script still includes information about the specific website that the content script is on, it can still send the settings specific to that website instead, if the user settings are configured that way.
 

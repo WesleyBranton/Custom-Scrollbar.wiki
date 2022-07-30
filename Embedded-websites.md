@@ -6,8 +6,7 @@ In the advanced settings in the Custom Scrollbars add-on, you can specify whethe
 
 Using the example described above, allowing embedded websites to inherit the scrollbar appearance from the main website would mean that Website B will display a red scrollbar like Website A. If you prevent embedded websites from inheriting the scrollbar appearance, Website B will display a blue scrollbar and Website A will display a red scrollbar.
 
-Setting this option to "Yes" is recommended for most users.
+Setting this option to `Yes` is recommended for most users.
 
 ## How to access this setting
-
-This setting can be found on the Custom Scrollbars options page. It is on the Website Rules tab under the Advanced Settings collapsible section.
+This setting can be found on the Custom Scrollbars options page. It is on the `Website Rules` tab under the `Advanced Settings` collapsible section.

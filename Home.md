@@ -1,14 +1,27 @@
-Welcome to the Custom Scrollbar wiki!
+Custom Scrollbars is a free browser add-on that allows you to customize the appearance of your scrollbars. You can adjust the color and size of the scrollbar, along with an assortment of other settings.
 
-## Features
-* [[Using settings profiles]]
-* [[Using website rules]]
-  * [Additional settings for embedded websites](https://github.com/WesleyBranton/Custom-Scrollbar/wiki/Embedded-websites)
+<a href="https://addons.mozilla.org/firefox/addon/custom-scrollbars/" target="_blank">
+  <img src="https://github.com/WesleyBranton/Custom-Scrollbar/blob/main/.github/firefox.png" alt="Get the Add-on on Firefox">
+</a>
+<a href="https://chrome.google.com/webstore/detail/custom-scrollbars/ddbipglapfjojhfapmpmofnaoellkggc" target="_blank">
+  <img src="https://github.com/WesleyBranton/Custom-Scrollbar/blob/main/.github/chrome.png" alt="Available in the Chrome Web Store">
+</a>
+<a href="https://microsoftedge.microsoft.com/addons/detail/custom-scrollbars/lbndfndhkcagjkndlnpllplacpfmbpbk" target="_blank">
+  <img src="https://github.com/WesleyBranton/Custom-Scrollbar/blob/main/.github/edge.png" alt="Get it from Microsoft">
+</a>
 
-## Having issues with the browser extension?
-* [Customized scrollbar not working in Private Browsing](https://github.com/WesleyBranton/Custom-Scrollbar/wiki/No-customizations-in-Private-Browsing-mode)
-* [Customized scrollbar not working on search pages](https://github.com/WesleyBranton/Custom-Scrollbar/wiki/No-customizations-on-search-pages) (Opera only)
-* [What pages does this extension not customize?](https://github.com/WesleyBranton/Custom-Scrollbar/wiki/Pages-this-extension-cannot-modify)
-* [Scrollbar customization is not being applied](https://github.com/WesleyBranton/Custom-Scrollbar/wiki/Scrollbar-customization-is-not-being-applied) (Firefox only)
-* [Custom colors are not applied](https://github.com/WesleyBranton/Custom-Scrollbar/wiki/No-color-customizations) (Firefox only)
-* [Custom width is not applied](https://github.com/WesleyBranton/Custom-Scrollbar/wiki/No-width-customizations) (Firefox only)
+- **Getting started**
+  - [[Installing add-on|Installation]]
+  - [[Managing scrollbars]]
+  - [[Customizing scrollbars|Scrollbar customization options]]
+    - [[Automatically hide your scrollbar|Hiding scrollbar when not in use]]
+  - [[Linking scrollbars to websites|Using website rules]]
+  - [[Backing up settings|Backup and restore settings]]
+- **Troubleshooting**
+  - [[Not working in Private Browsing|No customizations in Private Browsing mode]]
+  - [[Not working on search results|No customizations on search pages]]
+  - [[Not working on browser pages|Pages this extension cannot modify]]
+  - [[Scrollbars are not being customized|Scrollbar customization is not being applied]]
+- **Contributing**
+  - [How you can help](https://github.com/WesleyBranton/Custom-Scrollbar/blob/main/README.md#contribute)
+  - [[People who have contributed to Custom Scrollbars|Credits]]s

@@ -1,0 +1,15 @@
+- **Getting started**
+  - [[Installing add-on|Installation]]
+  - [[Managing scrollbars]]
+  - [[Customizing scrollbars|Scrollbar customization options]]
+    - [[Automatically hide your scrollbar|Hiding scrollbar when not in use]]
+  - [[Linking scrollbars to websites|Using website rules]]
+  - [[Backing up settings|Backup and restore settings]]
+- **Troubleshooting**
+  - [[Not working in Private Browsing|No customizations in Private Browsing mode]]
+  - [[Not working on search results|No customizations on search pages]]
+  - [[Not working on browser pages|Pages this extension cannot modify]]
+  - [[Scrollbars are not being customized|Scrollbar customization is not being applied]]
+- **Contributing**
+  - [How you can help](https://github.com/WesleyBranton/Custom-Scrollbar/blob/main/README.md#contribute)
+  - [[People who have contributed to Custom Scrollbars|Credits]]

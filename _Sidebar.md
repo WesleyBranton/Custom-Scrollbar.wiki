@@ -3,6 +3,7 @@
   - [[Managing scrollbars]]
   - [[Customizing scrollbars|Scrollbar customization options]]
     - [[Automatically hide your scrollbar|Hiding scrollbar when not in use]]
+    - [[Enabling wide scrollbars on Firefox|How to enable wide scrollbars on Firefox]]
   - [[Linking scrollbars to websites|Using website rules]]
   - [[Backing up settings|Backup and restore settings]]
 - **Troubleshooting**

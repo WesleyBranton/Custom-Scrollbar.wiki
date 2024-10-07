@@ -2,6 +2,8 @@
 
 The `Platform default` width is the width that Firefox automatically uses for your operating system. Depending on your operating system, this can sometimes be adjusted in your operating system settings.
 
+For more information on enabling wide scrollbars in Firefox, please refer to [[How to enable wide scrollbars on Firefox]].
+
 ## Why is there no custom width option on Firefox?
 Firefox is currently using the draft W3C [CSS Scrollbars Module Level 1](https://drafts.csswg.org/css-scrollbars-1/#scrollbar-width) standard. This standard does not provide the ability to use any width other than the 3 presets defined in the standard (auto, thin and none).
 

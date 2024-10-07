@@ -15,6 +15,7 @@ Custom Scrollbars is a free browser add-on that allows you to customize the appe
   - [[Managing scrollbars]]
   - [[Customizing scrollbars|Scrollbar customization options]]
     - [[Automatically hide your scrollbar|Hiding scrollbar when not in use]]
+    - [[Enabling wide scrollbars on Firefox|How to enable wide scrollbars on Firefox]]
   - [[Linking scrollbars to websites|Using website rules]]
   - [[Backing up settings|Backup and restore settings]]
 - **Troubleshooting**
@@ -24,4 +25,4 @@ Custom Scrollbars is a free browser add-on that allows you to customize the appe
   - [[Scrollbars are not being customized|Scrollbar customization is not being applied]]
 - **Contributing**
   - [How you can help](https://github.com/WesleyBranton/Custom-Scrollbar/blob/main/README.md#contribute)
-  - [[People who have contributed to Custom Scrollbars|Credits]]s
+  - [[People who have contributed to Custom Scrollbars|Credits]]

@@ -1,6 +1,7 @@
 If your custom scrollbar is not being displayed on any pages when in Private Browsing or Incognito mode, the extension likely doesn't have permission to run while in that mode. This is the default behaviour of most browsers, to protect user privacy.
 
-> **NOTE:** Some pages cannot be customized by this browser extension. For more information, please review [[Pages this extension cannot modify]].
+> [!NOTE]
+> Some pages cannot be customized by this browser extension. For more information, please review [[Pages this extension cannot modify]].
 
 To allow the add-on to run while in Private Browsing mode, follow these steps:
 
@@ -32,4 +33,5 @@ To allow the add-on to run while in Private Browsing mode, follow these steps:
 4. Ensure that the toggle for the `Allow in incognito` option is set to on (it will be blue with the switch set to the right).
 5. Restart Opera.
 
-> **NOTE:** The Opera browser also has an additional security setting that limits extensions from accessing search results pages. For more information, please review [[No customizations on search pages]].
+> [!NOTE]
+> The Opera browser also has an additional security setting that limits extensions from accessing search results pages. For more information, please review [[No customizations on search pages]].

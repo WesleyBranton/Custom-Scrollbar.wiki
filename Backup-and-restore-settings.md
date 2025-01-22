@@ -8,9 +8,11 @@ You may be asked to grant Custom Scrollbars permission to manage your downloads 
 ## Restoring settings
 To restore your settings using a backup file, go to the `Backup / Restore` tab on the Custom Scrollbars option page. Press the `Select File` button to locate the backup file and then press the `Restore` button.
 
-> **WARNING:** Restoring a backup will erase your existing settings.
+> [!CAUTION]
+> Restoring a backup will erase your existing settings.
 
 ## Transferring settings to another browser
 If you want to tranfer your settings from one browser or computer to another, first create a backup of your settings. Transfer that backup file to the new computer. Now restore the backup on the new computer.
 
-> **NOTE:** Some customization options are not available on some browsers. When restoring a backup from a different browser (for example, a Google Chrome backup on Firefox), some settings may not match what's available on that browser.
+> [!NOTE]
+> Some customization options are not available on some browsers. When restoring a backup from a different browser (for example, a Google Chrome backup on Firefox), some settings may not match what's available on that browser.

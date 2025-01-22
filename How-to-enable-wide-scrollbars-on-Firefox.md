@@ -1,10 +1,12 @@
-> **NOTE:** This help page only applies to Firefox users.
+> [!NOTE]
+> This help page only applies to Firefox users.
 
 Due to technical limitations in the Firefox browser, wide scrollbars cannot be enabled using the Custom Scrollbars add-on in Firefox. For a more detailed explaination behind this, please refer to [[What is the platform default width]].
 
 However, using some advanced settings within Firefox, you can manually adjust the size and other appearance settings of your scrollbars. This help page will walk you through the process.
 
-> **NOTE:** Changing these settings will impact all saved scrollbars that are using the `Platform Default` width.
+> [!IMPORTANT]
+> Changing these settings will impact all saved scrollbars that are using the `Platform Default` width.
 
 ## How to enable wide scrollbars
 ### 1. Opening the configuration editor
@@ -34,7 +36,8 @@ But what do these numbers mean? Each number represents a type of computer operat
 
 Changing this setting will have an immediate effect on Firefox, so you can easily open a new tab to test out the settings to see which style you prefer.
 
-> **NOTE:** Some styles may behave differently. The `Automatically hide scrollbar` setting in the Custom Scrollbars add-on may not work properly with all styles.
+> [!IMPORTANT]
+> Some styles may behave differently. The `Automatically hide scrollbar` setting in the Custom Scrollbars add-on may not work properly with all styles.
 
 ### 4. Changing the scrollbar size
 Finally, you can control the size of your scrollbar.

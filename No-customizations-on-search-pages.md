@@ -1,8 +1,10 @@
-> **NOTE:** This help page only applies to Opera users.
+> [!NOTE]
+> This help page only applies to Opera users.
 
 If your custom scrollbar is not being displayed on search pages, the extension likely doesn't have permission to run on search result pages. This is the default behaviour of extensions installed on the Opera browser, to prevent extensions from viewing or modifying search results.
 
-> **NOTE:** Some pages cannot be customized by this browser extension. For more information, please review [[Pages this extension cannot modify]].
+> [!NOTE]
+> Some pages cannot be customized by this browser extension. For more information, please review [[Pages this extension cannot modify]].
 
 To allow the add-on to run while on search results pages, follow these steps:
 

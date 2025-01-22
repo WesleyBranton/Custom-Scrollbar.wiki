@@ -1,1 +1,2 @@
+> [!IMPORTANT]
 > This page has been moved to [[Installation]]

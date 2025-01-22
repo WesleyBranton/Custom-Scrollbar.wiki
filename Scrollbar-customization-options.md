@@ -4,11 +4,13 @@ Custom Scrollbars provides many options that allow you customize the appearance 
 You can set the size of your scrollbar using this option. This applies to both the vertical and horizontal scrollbars. Due to limitations on some browsers, the size options may differ.
 
 ### Platform default
+> [!NOTE]
 > This option is only available on Firefox
 
 The `Platform default` width is the width that Firefox automatically uses for your operating system. Depending on your operating system, this can sometimes be adjusted in your operating system's settings. For more information on this option, see [[What is the platform default width]].
 
 ### Wide
+> [!NOTE]
 > This option is only available on Google Chrome and Microsoft Edge
 
 The `Wide` width will make the scrollbar larger than the `Thin` width.
@@ -20,6 +22,7 @@ The `Thin` width will make the scrollbar thinner. On Firefox, the scrollbar butt
 The `Hidden` width will make the scrollbar invisible.
 
 ### Other
+> [!NOTE]
 > This option is only available on Google Chrome and Microsoft Edge
 
 The `Other` option allows you to manually specify the size of the scrollbar using a variety of measurement units. For more information, see [[Custom scrollbar width]].
@@ -28,11 +31,13 @@ The `Other` option allows you to manually specify the size of the scrollbar usin
 This option allows you to automatically hide the scrollbar for components that you are not interacting with. This option will hide the scrollbar unless you are hovering over the component. For example, if you are hoving your mouse over a text box, the scrollbar will be visible. For more information on this feature, see [[Hiding scrollbar when not in use]].
 
 ## Scrollbar buttons
+> [!NOTE]
 > This option is only available on Google Chrome and Microsoft Edge
 
 This option allows you to enable or disable the arrow buttons that appear at the top and bottom (or left and right) of the scrollbar. The buttons match the color of the scrollbar thumb and you can specify whether you want the arrow to be light or dark. By default, the scrollbar buttons are not visible.
 
 ## Scrollbar roundness
+> [!NOTE]
 > This option is only available on Google Chrome and Microsoft Edge
 
 This option controls the corner rounding of the scrollbar thumb. The option is represented by a percentage, with 0% indicating no corner rounding and 100% indicating completely rounded corners.

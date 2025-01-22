@@ -12,7 +12,8 @@ When you have created your new scrollbar, it will automatically be selected in t
 ## Removing scrollbars
 If you no longer want to use a scrollbar, you can remove it using the `Remove` button in the `Scrollbar` section. Make sure that you have the scrollbar that you wish to remove selected on the scrollbar list menu. You will be asked to confirm your action before the scrollbar is removed.
 
-> **IMPORTANT:** Removing a scrollbar is permanent and cannot be undone.
+> [!CAUTION]
+> Removing a scrollbar is permanent and cannot be undone.
 
 If the scrollbar you are trying to remove is currently set as the default scrollbar, you will not be able to remove it. You must first set another scrollbar as the default (see the *Setting a default scrollbar* section below).
 

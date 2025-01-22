@@ -2,6 +2,7 @@ Custom Scrollbars is a free browser add-on that can be installed on most interne
 
 When installing the add-on, you may be required to grant the add-on some permissions. For more information on what permissions the add-on requires and why, see the [[About Permissions]] page.
 
+> [!IMPORTANT]
 > To ensure that you are downloading a legitimate and up-to-date copy of the Custom Scrollbars add-on, please only download the add-on from the official sources listed on this page.
 
 <a href="https://addons.mozilla.org/firefox/addon/custom-scrollbars/" target="_blank">

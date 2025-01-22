@@ -3,7 +3,8 @@ Website Rules are used to link a scrollbar to a specific website, allowing you t
 ## Adding Website Rules
 When you are on the website you would like to create a Website Rule for, click the Custom Scrollbars toolbar button. This will show you what scrollbar is currently being used on that website. You can select the scrollbar you would like to use on that website and press the `Use on this website` button.
 
-> **NOTE:** If the toolbar menu does not show the `Use on this website` button, a Website Rule cannot be applied to that page. See [[Pages this extension cannot modify]] for more information.
+> [!TIP]
+> If the toolbar menu does not show the `Use on this website` button, a Website Rule cannot be applied to that page. See [[Pages this extension cannot modify]] for more information.
 
 Website Rules can also be manually added from the `Website Rules` tab on the add-on options page. This page will list all of the Website Rules that are currently added and you can press the `Add` button to create a new Website Rule.
 

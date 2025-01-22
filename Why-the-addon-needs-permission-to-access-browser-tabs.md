@@ -1,4 +1,5 @@
-> **NOTE:** This help page only applies to Firefox users.
+> [!NOTE]
+> This help page only applies to Firefox users.
 
 As of version 3.1.1, Firefox users now need to give the Custom Scrollbars add-on permission to access the browser tabs. In the interest of transparency, I'd like to offer an explanation of why this new permission is required.
 
